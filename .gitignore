@@ -1,0 +1,52 @@
+# Environnements virtuels
+venv/
+env/
+.venv/
+
+# Fichiers Python compilés
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fichiers de logs
+*.log
+
+# Fichiers de base de données SQLite (si tu testes en local)
+db.sqlite3
+
+# Config Django
+*.pot
+*.pyc
+*.pyo
+*.pyd
+
+# Migrations compilées
+*/migrations/__pycache__/
+*.mo
+
+# Jetbrains / VSCode
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Caches
+*.egg-info/
+*.egg
+.eggs/
+*.manifest
+*.spec
+*.coverage
+.coverage.*
+.cache
+.pytest_cache/
+htmlcov/
+
+# Static & media (générés automatiquement)
+staticfiles/
+media/
+
+# Fichiers secrets (ne JAMAIS push ton .env)
+.env
